@@ -24,6 +24,7 @@ nav:
     - 壁纸: Website/壁纸.md
     - PPT模板: Website/PPT模板.md
     - 编程学习: Website/编程.md
+    - 白板工具: Website/白板工具.md
 theme:
   name: material
   features:
